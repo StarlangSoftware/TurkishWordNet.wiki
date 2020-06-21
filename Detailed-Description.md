@@ -48,7 +48,7 @@ The literals inside the Synonym are found as index based with the following meth
 
 	Literal getLiteral(int index)
 
-For example, all the literals inside a synonym,
+For example, all the literals inside a synonym can be found with the following:
 
 	for (int i = 0; i < synonym.literalSize(); i++){
 		literal = synonym.getLiteral(i);
